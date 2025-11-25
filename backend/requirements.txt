@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+numpy
+opencv-python
+pytesseract
+joblib
+scikit-learn
+tensorflow
+transformers
+torch
+nltk
+scipy
